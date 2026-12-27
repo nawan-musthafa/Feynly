@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FAF7F2" />
+    <meta name="description" content="Feynly — ranked JEE preparation. Elo ladder, ghost-pace timers, and instant concept breakdowns." />
+    <title>Feynly — Ranked JEE Ladder</title>
+      <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+      <script>
+      // Apply saved theme before React mounts — avoids flash of wrong theme
+      try {
+        if (localStorage.getItem('feynly:theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
